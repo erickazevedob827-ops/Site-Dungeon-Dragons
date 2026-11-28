@@ -141,7 +141,7 @@ body {
 
 
 .Fundo {
-    background-image: url("../IMG/image.png");
+   background-image: url("../IMG/image.png"); 
     background-repeat: no-repeat;
     background-size: 100% 120%;
     background-position: center;
