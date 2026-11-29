@@ -24,18 +24,18 @@ window.addEventListener("scroll", function () {
 const openButtons = document.querySelectorAll(".Open-modal");
 
 openButtons.forEach(button => {
-    button.addEventListener('mouseenter', ()=> {
+    button.addEventListener('click', ()=> {
         const modalid = button.getAttribute('data-modal');
         const modal = document.getElementById(modalid);
         
-        modal.show();
+        modal.showModal();
     });
 });
 
-const closeButtons = document.querySelectorAll(".Open-modal");
+const closeButtons = document.querySelectorAll(".close-modal");
 
 closeButtons.forEach(button => {
-    button.addEventListener('mouseleave', ()=> {
+    button.addEventListener('click', ()=> {
         const modalid = button.getAttribute('data-modal');
         const modal = document.getElementById(modalid);
         

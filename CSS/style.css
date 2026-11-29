@@ -12,6 +12,7 @@ RESET CSS
     font-family: "Bona Nova SC", serif;
     font-style: normal;
     scrollbar-width: none;
+   
     
 }
 
@@ -131,7 +132,8 @@ body {
 
 
 main {
-    background-color: rgba(14, 14, 14, 0.8);
+
+    background-color: rgba(14, 14, 14, 0.875);
     width: 75%;
     border-radius: 12px;
     display: flex;
@@ -139,6 +141,7 @@ main {
     align-items: center;
     justify-content: center;
     margin: 0 auto;
+    
 }
 
 .Fundo {
@@ -204,6 +207,7 @@ li:hover {
     background-color: rgba(0, 0, 0, 0.5);
     scale: 1.2;
     transition: 0.3s ease;
+    
 }
 
 a {
@@ -211,7 +215,11 @@ a {
     justify-content: center;
     text-decoration: none;
     color: white;
+    transition: color 0.3s ease;
 }
+a:hover{
+    color: rgb(253, 202, 102);
+}   
 
 button {
     background-color: rgb(253, 202, 102);
@@ -263,6 +271,11 @@ button:hover {
     width: 100%;
     scale: 0.7;
     z-index: 0;
+    transition: scale 0.5s ease;
+}
+
+#ded:hover {
+    scale: 0.85;
 }
 
 #dnd {
