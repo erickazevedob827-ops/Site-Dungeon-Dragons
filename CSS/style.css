@@ -401,3 +401,12 @@ footer a{
     font-size: 18px;
 }
  
+
+.button-raca a{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+  
+}
