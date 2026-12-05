@@ -278,6 +278,19 @@ button {
     scale: 0.85;
 }
 
+#ded1 {
+    display: flex;
+    margin: auto;
+    width: 100%;
+    scale: 0.6;
+    z-index: 0;
+    transition: scale 0.5s ease;
+}
+
+#ded1:hover {
+    scale: 0.7;
+}
+
 #dnd {
     color: red;
 }
@@ -318,6 +331,7 @@ footer a{
     border-radius: 12px;
     color: rgb(253,202,102);
     transition: 0.3s;
+    margin-top: 150px;
 }
 
 .raca:hover{
@@ -348,7 +362,7 @@ footer a{
     border-radius: 12px;
     border-style: none;
     transition: background-color 0.3s ease;
-     transition: scale 0.3s ease;
+    transition: scale 0.3s ease;
     font-size: 0.5cm;
 }
 
@@ -375,6 +389,7 @@ footer a{
     align-items: center;
     justify-content: center;
     text-align: center;
+    font-size: 24px;
 }
 
 .info-raca2{
@@ -383,4 +398,6 @@ footer a{
     align-items: center;
     justify-content: center;
     text-align: center;
+    font-size: 18px;
 }
+ 
