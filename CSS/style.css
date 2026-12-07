@@ -65,7 +65,7 @@ RESET CSS
     color: rgb(253, 202, 102);
     font-size: 0.4cm;
     width: 75%;
-    height: 70vh;
+    height: auto;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -109,7 +109,7 @@ RESET CSS
      color: rgb(253, 202, 102);
     font-size: 0.4cm;
     width: 75%;
-    height: 70vh;
+    height: auto;
     display: flex;
     justify-content: center;
     align-items: center;
