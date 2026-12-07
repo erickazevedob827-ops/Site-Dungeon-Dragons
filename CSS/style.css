@@ -249,8 +249,6 @@ button {
 
 #img-logo {
     content: url("./IMG/546376-removebg-preview.png");
-    background-size: cover;
-    background-repeat: no-repeat;
     width: 50%;
     height: 75px;
     border-radius: 12px;
@@ -259,8 +257,6 @@ button {
 
 #img-logo.scrolled {
     content: url("./IMG/image-removebg-preview.png");
-    background-size: cover;
-    background-repeat: no-repeat;
     width: 150px;
     height: 75px;
 }
